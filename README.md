@@ -293,7 +293,6 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 ### • Document & PDF Viewer
 
 * [**Anx Reader**](https://github.com/Anxcye/anx-reader) <sup>**[[F-Droid](https://f-droid.org/packages/com.anxcye.anx_reader)]**</sup>
-* [**Book Reader**](https://gitlab.com/axet/android-book-reader) <sup>**[[F-Droid](https://f-droid.org/packages/com.github.axet.bookreader)]**</sup>
 * [**Book's Story**](https://github.com/Acclorite/book-story) <sup>**[[F-Droid](https://f-droid.org/packages/ua.acclorite.book_story)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/ua.acclorite.book_story)]**</sup>
 * [**Episteme Reader**](https://github.com/Aryan-Raj3112/episteme) <sup>**[[F-Droid](https://f-droid.org/packages/com.aryan.reader.oss)]**</sup>
 * [**Fossify Documents**](https://github.com/FossifyOrg/Documents) <sup>**[[F-Droid](https://f-droid.org/packages/org.fossify.documents)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.fossify.documents)]**</sup>
