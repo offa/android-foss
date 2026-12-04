@@ -234,6 +234,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**Clock**](https://github.com/BlackyHawky/Clock) <sup>**[[F-Droid](https://f-droid.org/packages/com.best.deskclock)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.best.deskclock)]**</sup>
 * [**Clock You**](https://github.com/you-apps/ClockYou) <sup>**[[F-Droid](https://f-droid.org/packages/com.bnyro.clock)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.bnyro.clock)]**</sup>
 * [**Fossify Clock**](https://github.com/FossifyOrg/Clock) <sup>**[[F-Droid](https://f-droid.org/packages/org.fossify.clock)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.fossify.clock)]**</sup>
+* [**Mascot**](https://github.com/Hotaro26/Mascot)
 * [**Simple Alarm Clock**](https://github.com/yuriykulikov/AlarmClock) <sup>**[[F-Droid](https://f-droid.org/packages/com.better.alarm)]**</sup>
 * [**Smart EggTimer**](https://github.com/woheller69/eggtimer) <sup>**[[F-Droid](https://f-droid.org/packages/org.woheller69.eggtimer)]**</sup>
 
