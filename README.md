@@ -1051,6 +1051,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**PPSSPP**](https://github.com/hrydgard/ppsspp) <sup>**[[F-Droid](https://f-droid.org/packages/org.ppsspp.ppsspp)]**</sup>
 * [**RetroArch**](https://github.com/libretro/RetroArch) <sup>**[[F-Droid](https://f-droid.org/packages/com.retroarch)]**</sup>
 * [**Vita3K**](https://github.com/Vita3K/Vita3K)
+* [**Winlator Ludashi**](https://github.com/StevenMXZ/Winlator-Ludashi)
 
 ### • Miscellaneous
 
