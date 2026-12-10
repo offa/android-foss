@@ -483,6 +483,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**Trime**](https://github.com/osfans/trime) <sup>**[[F-Droid](https://f-droid.org/packages/com.osfans.trime)]**</sup>
 * [**Unexpected Keyboard**](https://github.com/Julow/Unexpected-Keyboard) <sup>**[[F-Droid](https://f-droid.org/packages/juloo.keyboard2)]**</sup>
 * [**Urik**](https://github.com/urikdev/Urik) <sup>**[[F-Droid](https://f-droid.org/packages/com.urik.keyboard)]**</sup>
+* [**Voice Keyboard**](https://github.com/rustemar/voice-keyboard) <sup>**[[F-Droid](https://f-droid.org/packages/com.tyraen.voicekeyboard)]**</sup>
 
 ### • Launcher & Desktop
 
