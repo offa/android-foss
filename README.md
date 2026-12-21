@@ -272,6 +272,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 ### • Diary
 
 * [**Daily You**](https://github.com/Demizo/Daily_You) <sup>**[[F-Droid](https://f-droid.org/packages/com.demizo.daily_you)]**</sup>
+* [**DailyVox**](https://github.com/intrepidkarthi/dailyvox)
 * [**Easy Diary**](https://github.com/hanjoongcho/aaf-easydiary) <sup>**[[F-Droid](https://f-droid.org/packages/me.blog.korn123.easydiary)]**</sup>
 
 ### • Dialer
