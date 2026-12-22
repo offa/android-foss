@@ -271,6 +271,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 
 ### • Diary
 
+* [**AdventureLog Client**](https://github.com/DesarrolloAntonio/AdventureLog-Client)
 * [**Daily You**](https://github.com/Demizo/Daily_You) <sup>**[[F-Droid](https://f-droid.org/packages/com.demizo.daily_you)]**</sup>
 * [**Easy Diary**](https://github.com/hanjoongcho/aaf-easydiary) <sup>**[[F-Droid](https://f-droid.org/packages/me.blog.korn123.easydiary)]**</sup>
 
