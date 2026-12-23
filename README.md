@@ -981,6 +981,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**Riseup VPN**](https://0xacab.org/leap/bitmask_android) <sup>**[[F-Droid](https://f-droid.org/packages/se.leap.riseupvpn)]**</sup>
 * [**Tailscale**](https://github.com/tailscale/tailscale-android) <sup>**[[F-Droid](https://f-droid.org/packages/com.tailscale.ipn)]**</sup>
 * [**UpVPN**](https://github.com/upvpn/upvpn-app) <sup>**[[F-Droid](https://f-droid.org/packages/app.upvpn.upvpn)]**</sup>
+* [**URnetwork**](https://github.com/urnetwork/android) <sup>**[[F-Droid](https://f-droid.org/packages/com.bringyour.network)]**</sup>
 * [**WG Tunnel**](https://github.com/wgtunnel/wgtunnel) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.zaneschepke.wireguardautotunnel)]**</sup>
 * [**WireGuard**](https://git.zx2c4.com/wireguard-android)
 
