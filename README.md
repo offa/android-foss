@@ -744,6 +744,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 
 ### • Productivity
 
+* [**Annapurna**](https://github.com/ShashankS1011/Annapurna)
 * [**Flux**](https://github.com/chindaronit/Flux) <sup>**[[F-Droid](https://f-droid.org/packages/com.flux)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.flux)]**</sup>
 * [**Nudge**](https://github.com/astraedus/nudge) <sup>**[[F-Droid](https://f-droid.org/packages/dev.astraedus.nudge)]**</sup>
 * [**Read Later**](https://github.com/sak96/read_later) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/io.github.sak.read.it.later)]**</sup>
