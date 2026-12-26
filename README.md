@@ -752,6 +752,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 
 ### • Public Transport
 
+* [**Biclou**](https://github.com/poka-IT/biclou)
 * [**Bimba**](https://git.apiote.xyz/Bimba.git) <sup>**[[F-Droid](https://f-droid.org/packages/xyz.apiote.bimba.czwek)]**</sup>
 * [**Transito**](https://git.sr.ht/~mil/transito) <sup>**[[F-Droid](https://f-droid.org/packages/ht.sr.git.mil.transito)]**</sup>
 * [**Transportr**](https://github.com/grote/transportr) <sup>**[[F-Droid](https://f-droid.org/packages/de.grobox.liberario)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/de.grobox.liberario)]**</sup>
