@@ -143,6 +143,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**Kahon**](https://github.com/AmanoTeam/Kahon) <sup>**[[F-Droid](https://f-droid.org/packages/com.amanoteam.kahon)]**</sup>
 * [**Manga Translator**](https://github.com/jedzqer/manga-translator-android)
 * [**Nekome**](https://github.com/Chesire/Nekome) <sup>**[[F-Droid](https://f-droid.org/packages/com.chesire.nekome)]**</sup>
+* [**Waifu Deck**](https://github.com/fancydirty/waifu-deck)
 
 ### • Automation
 
