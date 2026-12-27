@@ -12,7 +12,7 @@ jobs:
     name: Markdownlint
     steps:
       - name: Checkout
-        uses: actions/checkout@main
+        uses: actions/checkout@v7
       - name: Markdownlint
         uses: nosborn/github-action-markdown-cli@85611bef0da53168168939754ff9d8f6073a8fec
         with:
@@ -24,6 +24,10 @@ jobs:
     name: Check format
     steps:
       - name: Checkout
-        uses: actions/checkout@main
+        uses: actions/checkout@v7
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
       - name: Check format
         run: python3 check_format.py
