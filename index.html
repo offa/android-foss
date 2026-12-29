@@ -3,73 +3,212 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
+	<meta name="description" content="A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy.">
 	<title>Android FOSS</title>
-	<link rel="stylesheet" href="">
 	<link rel="icon" href="android.svg" type="image/svg+xml">
 	<style>
+		:root
+		{
+			color-scheme: light dark;
+			--background: light-dark( #f6f8fa, #0d1117 );
+			--surface: light-dark( #ffffff, #161b22 );
+			--text: light-dark( #1f2328, #e6edf3 );
+			--border: light-dark( #d1d9e0, #30363d );
+			--link: light-dark( #0969da, #58a6ff );
+			--alert: light-dark( #cf222e, #f85149 );
+		}
+		:root[data-theme="light"] { color-scheme: light; }
+		:root[data-theme="dark"] { color-scheme: dark; }
+		*
+		{
+			box-sizing: border-box;
+		}
+		body
+		{
+			margin: 0;
+			padding: 1rem;
+			background: var( --background );
+			color: var( --text );
+			font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+			font-size: 1rem;
+			line-height: 1.6;
+			overflow-wrap: break-word;
+		}
 		main
 		{
-			font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
-			font-size: 16px;
-			line-height: 1.5;
 			max-width: 960px;
-			width: 100%;
 			margin: auto;
+			padding: clamp( 1rem, 4vw, 3rem );
+			background: var( --surface );
+			border: 1px solid var( --border );
+			border-radius: 12px;
 		}
-		select
+		a
+		{
+			color: var( --link );
+			text-decoration: none;
+		}
+		a:hover
+		{
+			text-decoration: underline;
+		}
+		h1, h2, h3
+		{
+			line-height: 1.25;
+			margin: 2rem 0 1rem;
+			scroll-margin-top: 1rem;
+		}
+		h1, h2
+		{
+			padding-bottom: .3rem;
+			border-bottom: 1px solid var( --border );
+		}
+		h1
+		{
+			margin-top: 0;
+		}
+		img
+		{
+			max-width: 100%;
+		}
+		hr
+		{
+			border: 0;
+			border-top: 1px solid var( --border );
+		}
+		pre
+		{
+			overflow-x: auto;
+			padding: 1rem;
+			background: var( --background );
+			border-radius: 8px;
+		}
+		blockquote
+		{
+			margin: 1rem 0;
+			padding: .1rem 1rem;
+			border-left: 4px solid var( --border );
+		}
+		blockquote.alert
+		{
+			border-left-color: var( --alert );
+		}
+		.alert-title
+		{
+			color: var( --alert );
+			font-weight: 600;
+		}
+		.controls
 		{
 			position: fixed;
-			bottom: 0;
-			right: 0;
+			right: 1rem;
+			bottom: 1rem;
+			display: flex;
+			gap: .5rem;
+		}
+		.controls > *
+		{
+			padding: .5rem .9rem;
+			background: var( --surface );
+			color: var( --text );
+			border: 1px solid var( --border );
+			border-radius: 999px;
+			font: inherit;
+			font-size: .875rem;
+			cursor: pointer;
 		}
 	</style>
 </head>
 <body>
 
-	<select onchange="changeCSS( this.value )">
-		<option value="darkly">Darkly</option>
-		<option value="united">United</option>
-		<option value="flatly">Flatly</option>
-		<option value="quartz">Quartz</option>
-	</select>
+	<main>
+		<p>Loading the list… You can also <a href="https://github.com/offa/android-foss#readme">read it on GitHub</a>.</p>
+	</main>
 
-	<main></main>
+	<nav class="controls">
+		<a href="#table-of-contents">Contents</a>
+		<button type="button" id="theme-toggle">Toggle theme</button>
+	</nav>
 
-	<!-- JavaScript Library to Convert Markdown into HTML -->
-	<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+	<!-- JavaScript Library to Convert Markdown into HTML (major version pinned) -->
+	<script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
 
 	<!-- Marked plugin to add heading ID's -->
-	<script src="https://cdn.jsdelivr.net/npm/marked-gfm-heading-id/lib/index.umd.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/marked-gfm-heading-id@4/lib/index.umd.js"></script>
 
 	<script>
-		// Basic Settings
-		const defaultTheme = 'darkly';
-		const bootswatchVersion = '5.3.3'; // Last updated: 7 March, 2024
-		// Update last one only when https://www.jsdelivr.com/package/npm/bootswatch is updated.
+		const repositoryFiles = 'https://github.com/offa/android-foss/blob/master/';
 
-		// Configure marked.js to use Github heading ID's to allow the Contents list to function
-		marked.use( markedGfmHeadingId.gfmHeadingId() );
+		// Follow the system theme until the user picks one
+		const root = document.documentElement;
+		const prefersDark = window.matchMedia( '(prefers-color-scheme: dark)' );
 
-		// Get the markdown file, convert it to HTML & put it inside the main tag
-		fetch( 'README.md' )
-			.then( response => response.text() )
-			.then( data => {
-				document.querySelector( 'main' ).innerHTML = marked.parse( data );
-			})
-			.catch( error => console.error( 'Error:', error ) );
-
-		// Change the theme
-		const allowedThemes = ['darkly', 'united', 'flatly', 'quartz'];
-
-		function changeCSS( theme )
+		try
 		{
-			if ( !allowedThemes.includes( theme ) ) return;
-			document.querySelector( 'link' ).href
-					= `https://cdn.jsdelivr.net/npm/bootswatch@${bootswatchVersion}/dist/${theme}/bootstrap.min.css`;
+			const stored = localStorage.getItem( 'theme' );
+			if ( stored === 'light' || stored === 'dark' ) root.dataset.theme = stored;
+		}
+		catch {} // Storage may be blocked
+
+		document.getElementById( 'theme-toggle' ).addEventListener( 'click', () => {
+			const current = root.dataset.theme ?? ( prefersDark.matches ? 'dark' : 'light' );
+			root.dataset.theme = current === 'dark' ? 'light' : 'dark';
+
+			try
+			{
+				localStorage.setItem( 'theme', root.dataset.theme );
+			}
+			catch {}
+		});
+
+		// GitHub specific syntax which marked.js doesn't render on its own
+		function renderGitHubSyntax( main )
+		{
+			main.innerHTML = main.innerHTML.replaceAll( ':rotating_light:', '🚨' );
+
+			// Alerts like "> [!CAUTION]"
+			main.querySelectorAll( 'blockquote > p:first-child' ).forEach( paragraph => {
+				const marker = /^\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*/;
+				const match = paragraph.innerHTML.match( marker );
+				if ( !match ) return;
+
+				const type = match[1].charAt( 0 ) + match[1].slice( 1 ).toLowerCase();
+				paragraph.innerHTML = `<span class="alert-title">${type}</span><br>` + paragraph.innerHTML.replace( marker, '' );
+				paragraph.parentElement.classList.add( 'alert' );
+			});
+
+			// Show linked Markdown documents rendered on GitHub
+			main.querySelectorAll( 'a[href]' ).forEach( link => {
+				const href = link.getAttribute( 'href' );
+				if ( /^(?![a-z]+:|#|\/).+\.md(#.*)?$/i.test( href ) ) link.href = repositoryFiles + href;
+			});
 		}
 
-		// Set the default theme
-		changeCSS( defaultTheme );
+		// Get the markdown file, convert it to HTML & put it inside the main tag
+		const main = document.querySelector( 'main' );
+
+		fetch( 'README.md' )
+			.then( response => {
+				if ( !response.ok ) throw new Error( `HTTP ${response.status}` );
+				return response.text();
+			})
+			.then( data => {
+				// Heading ID's are required for the Contents list to function
+				marked.use( markedGfmHeadingId.gfmHeadingId() );
+				main.innerHTML = marked.parse( data );
+				renderGitHubSyntax( main );
+
+				// The target of a deep link only exists now
+				if ( location.hash )
+				{
+					document.getElementById( decodeURIComponent( location.hash.slice( 1 ) ) )?.scrollIntoView();
+				}
+			})
+			.catch( error => {
+				console.error( 'Error:', error );
+				main.innerHTML = '<p>The list could not be loaded. <a href="https://github.com/offa/android-foss#readme">Read it on GitHub</a>.</p>';
+			});
 	</script>
 </body>
 </html>
