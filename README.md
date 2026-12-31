@@ -795,6 +795,7 @@ A list of **Free** and **Open Source Software** ***(FOSS)*** for **Android** –
 * [**PSLab**](https://github.com/fossasia/pslab-android) <sup>**[[F-Droid](https://f-droid.org/packages/io.pslab)]**</sup>
 * [**Sky Map**](https://github.com/sky-map-team/stardroid) <sup>**[[F-Droid](https://f-droid.org/packages/com.google.android.stardroid)]**</sup>
 * [**Snow**](https://github.com/sahej-dev/Snow) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.sahej.snow)]**</sup>
+* [**StudyDesk**](https://github.com/Limecore-Studio/StudyDesk) <sup>**[[F-Droid](https://f-droid.org/packages/com.StudyDesk.app)]**</sup>
 * [**Wikipedia**](https://github.com/wikimedia/apps-android-wikipedia) <sup>**[[F-Droid](https://f-droid.org/packages/org.wikipedia)]**</sup>
 
 ### • SMS
